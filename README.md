@@ -1,5 +1,15 @@
 # AI App Blueprint
 
+<p align="center">
+  <a href="https://ai-app-blueprint-six.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-app-blueprint-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/ai-app-blueprint-light.svg" />
+      <img alt="ai-app-blueprint — adaptive editorial SVG plate" src="./assets/ai-app-blueprint-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
 An interactive, monochrome field guide to the recurring engineering decisions behind AI applications. It is organized around five practical lenses—context and retrieval, latency and cost, evaluation, security, and controlled tool use—plus an integrated capstone.
 
 ## Learning path

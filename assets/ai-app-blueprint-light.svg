@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="ai-app-blueprint 5-Node Pentagonal Radar Map">
+  <defs>
+    <linearGradient id="bg-ai-app-blueprint-light" x1="0" y1="0" x2="0" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#EEF3FA"/>
+    </linearGradient>
+    <pattern id="dots-ai-app-blueprint-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="halo-radar-light" cx="600" cy="342" r="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .radar-dot {
+        offset-path: path("M600.0,183.6 L730.6,299.6 L689.0,464.5 L515.2,458.8 L452.7,294.1 Z");
+        animation: radarOrbit 12s linear infinite;
+      }
+      @keyframes radarOrbit {
+        from { offset-distance: 0%; }
+        to   { offset-distance: 100%; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .radar-dot { animation: none; offset-distance: 18%; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#bg-ai-app-blueprint-light)"/>
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#dots-ai-app-blueprint-light)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="19.25" fill="none" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <circle cx="600" cy="342" r="185" fill="url(#halo-radar-light)"/>
+  <polygon points="600.0,298.0 641.8,328.4 625.9,377.6 574.1,377.6 558.2,328.4" fill="none" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 4"/>
+  <polygon points="600.0,254.0 683.7,314.8 651.7,413.2 548.3,413.2 516.3,314.8" fill="none" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 4"/>
+  <polygon points="600.0,210.0 725.5,301.2 677.6,448.8 522.4,448.8 474.5,301.2" fill="none" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 4"/>
+  <polygon points="600.0,166.0 767.4,287.6 703.5,484.4 496.5,484.4 432.6,287.6" fill="none" stroke="#94A3B8" stroke-opacity="0.42" stroke-width="1"/>
+  <line x1="600" y1="342" x2="600.0" y2="166.0" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="600" y1="342" x2="767.4" y2="287.6" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="600" y1="342" x2="703.5" y2="484.4" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="600" y1="342" x2="496.5" y2="484.4" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="600" y1="342" x2="432.6" y2="287.6" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <!-- Baseline dashed polygon -->
+  <polygon points="600.0,245.2 687.0,313.7 649.7,410.3 542.1,421.7 516.3,314.8" fill="none" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <!-- Blueprint profile polygon -->
+  <path d="M600.0,183.6 L730.6,299.6 L689.0,464.5 L515.2,458.8 L452.7,294.1 Z" fill="#2563EB" fill-opacity="0.11" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round"/>
+  <g class="radar-dot">
+    <circle r="8.5" fill="#2563EB" fill-opacity="0.24"/>
+    <circle r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.6"/>
+  </g>
+  <circle cx="600.0" cy="183.6" r="6" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="600.0" y="140.0" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#2563EB">CONTEXT</text>
+    <text x="600.0" y="154.0" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B">RAG · memory</text>
+  <circle cx="730.6" cy="299.6" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="789.4" y="281.6" text-anchor="start" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F59E0B">LATENCY / COST</text>
+    <text x="789.4" y="295.6" text-anchor="start" class="mono" font-size="9.5" fill="#64748B">routing · cache</text>
+  <circle cx="689.0" cy="464.5" r="6" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="721.5" y="504.4" text-anchor="start" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#10B981">EVAL</text>
+    <text x="721.5" y="518.4" text-anchor="start" class="mono" font-size="9.5" fill="#64748B">golden sets · CI</text>
+  <circle cx="515.2" cy="458.8" r="6" fill="#F43F5E" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="478.5" y="504.4" text-anchor="end" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#F43F5E">SECURITY</text>
+    <text x="478.5" y="518.4" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">guardrails · PII</text>
+  <circle cx="452.7" cy="294.1" r="6" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="410.6" y="281.6" text-anchor="end" class="mono" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#7C3AED">CONTROL</text>
+    <text x="410.6" y="295.6" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">HITL · fallback</text>
+
+  <g transform="translate(36, 38)">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.16em" fill="#64748B">FIG. 21 — PAPER &amp; PRISM</text>
+    <text x="0" y="24" class="sans" font-size="20" font-weight="700" letter-spacing="-0.02em" fill="#0F172A">AI Application Blueprint Radar</text>
+    <text x="0" y="42" class="mono" font-size="11" fill="#475569">five production pillars  ·  baseline vs. hardened target</text>
+  </g>
+
+  <g transform="translate(1164, 42)" text-anchor="end">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#64748B">BLUEPRINT &apos;PRODUCTION &apos;5-AXIS</text>
+    <text x="0" y="18" class="mono" font-size="11" fill="#475569">axes = <tspan fill="#1D4ED8" font-weight="700">5</tspan>  ·  coverage = <tspan fill="#059669" font-weight="700">84.8%</tspan></text>
+  </g>
+
+  <g transform="translate(36, 592)" class="mono" font-size="10" fill="#475569">
+    <circle cx="5" cy="-3.5" r="4" fill="#2563EB"/>
+    <text x="15" y="0">Context</text>
+
+    <circle cx="84" cy="-3.5" r="4" fill="#F59E0B"/>
+    <text x="94" y="0">Latency / Cost</text>
+
+    <circle cx="204" cy="-3.5" r="4" fill="#10B981"/>
+    <text x="214" y="0">Eval</text>
+
+    <circle cx="262" cy="-3.5" r="4" fill="#F43F5E"/>
+    <text x="272" y="0">Security</text>
+
+    <circle cx="344" cy="-3.5" r="4" fill="#7C3AED"/>
+    <text x="354" y="0">Control</text>
+  </g>
+
+  <text x="1164" y="592" text-anchor="end" class="mono" font-size="10" letter-spacing="0.06em" fill="#64748B">github.com/mahinigam/ai-app-blueprint</text>
+</svg>
